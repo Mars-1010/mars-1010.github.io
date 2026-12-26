@@ -1,0 +1,246 @@
+/* Night colours for the cave case pages. Loaded after cave.css, cave-v3.css, cave-editorial.css; layout stays there. */
+
+/* cave.css */
+:root { --bg: #f3e7d3; --panel: #f3e7d3; --line: #0b0a0e22; --muted: #c9bba6; --white: #0b0a0e; --cyan: #ff9a5c; --amber: #4b433d; }
+body { color: var(--#0b0a0e); }
+.eyebrow { color: #c9bba6; }
+.skip { background: #0d0c0f; color: #f3e7d3; }
+.case-nav { background: #f3e7d3ed; }
+.case-nav nav a { color: #c9bba6; }
+.case-nav nav a.active { background: #0d0d0f; color: #f3e7d3; }
+.nav-meta { color: #c9bba6; }
+.case-title-row h1 span { color: #c9bba6; }
+.case-title-row>p { color: #4b433d; }
+.reference-photo { background: #f3e7d3; }
+figcaption { color: #c9bba6; }
+figcaption a { border-bottom: 1px solid #0b0a0e35; }
+.story-copy>p { color: #c9bba6; }
+.story-copy>.lead { color: #0b0a0e; }
+.cta { background: var(--#0d0c0f); color: #f3e7d3; }
+.source-note a { border-bottom: 1px solid #c9bba6; }
+.next-view { background: #f3e7d3; }
+.next-view>span { color: #4b433d; }
+.future-intro>p { color: #4b433d; }
+.future-intro>p>span { color: #c9bba6; }
+.video-preview { border: 1px solid #ff9a5c59; background: #f3e7d3; }
+.video-preview>span { background: #f3e7d3bb; color: #c9bba6; }
+.world-modes>button { border: 1px solid #c9bba625; background: #f3e7d3; color: #c9bba6; }
+.world-modes>button.active { background: #f3e7d3; border-color: #ff9a5c7a; color: #4b433d; }
+.control-block { border-top: 1px solid #c9bba6; background: #f3e7d3; }
+.control-title { color: #c9bba6; }
+.chip { border: 1px solid #c9bba6; }
+.input-buttons button, .intent-buttons button { border: 1px solid #f3e7d3; background: none; color: #c9bba6; }
+.input-buttons button.active, .intent-buttons button.active { background: #17151a; color: #f3e7d3; border-color: #4b433d; }
+.control-block>p:not(.small-note) { color: #4b433d; }
+.control-block .small-note { color: #c9bba6; }
+.inline-button { background: none; border-bottom: 1px solid #c9bba6; color: #4b433d; }
+.slider-label { color: #c9bba6; }
+.slider-label output { color: #4b433d; }
+input[type=range] { accent-color: #ff9a5c; }
+#command-form { border: 1px solid #c9bba6; }
+#command-form input { background: #f3e7d3; color: #4b433d; }
+#command-form button { background: #f3e7d3; color: #0b0a0e; }
+.command-examples button { background: none; border-bottom: 1px solid #f3e7d3; color: #c9bba6; }
+.voice-row select { border: 1px solid #f3e7d3; background: #f3e7d3; color: #4b433d; }
+.outline-button { border: 1px solid #f3e7d3; background: none; color: #4b433d; }
+.xr-control p { color: #c9bba6; }
+.research-bridge { background: radial-gradient(ellipse at right,#f3e7d3,#f3e7d3); }
+.research-bridge>p { color: #c9bba6; }
+.how-intro h1 span { color: #ff9a5c; }
+.how-intro>p { color: #c9bba6; }
+.pipeline { background: #f3e7d3; border: 1px solid #f3e7d3; }
+.pipeline article>span { color: #ff9a5c; }
+.pipeline p { color: #c9bba6; }
+.pipeline code { color: #4b433d; }
+.pipeline-arrow { color: #ff9a5c; }
+.how-detail section>p { color: #c9bba6; }
+.how-detail pre { background: #f3e7d3; border: 1px solid #f3e7d3; color: #4b433d; }
+.how-detail section>.small-note { color: #c9bba6; }
+.implementation-list dt { color: #4b433d; }
+.implementation-list dd { color: #c9bba6; }
+.xr-explainer { background: #f3e7d3; }
+.xr-explainer p { color: #c9bba6; }
+.frontier-grid>article { border: 1px solid #f3e7d3; background: linear-gradient(160deg,#f3e7d3,#f3e7d3); }
+.tech-icon { color: #4b433d; }
+.frontier-grid small { color: #c9bba6; }
+.frontier-grid p { color: #c9bba6; }
+.readiness { color: #ff9a5c; }
+.frontier-grid a { border-top: 1px solid #f3e7d3; color: #4b433d; }
+.frontier-grid .tech-footnote { color: #c9bba6; }
+.references>a:not(.cta) { color: #c9bba6; }
+.case-footer { color: #c9bba6; }
+.case-footer a { color: #c9bba6; }
+input::placeholder { color: #c9bba6; }
+
+/* cave-v3.css */
+.future-intro h1 span { color: #c9bba6; }
+.future-intro>p a { border-bottom: 1px solid #c9bba6; color: #4b433d; }
+.baseline-switch { border: 1px solid #c9bba6; }
+.baseline-switch button { background: none; color: #c9bba6; }
+.baseline-switch button.active { background: #121115; color: #f3e7d3; }
+.photo-selector { color: #c9bba6; }
+.photo-selector button { background: none; color: #c9bba6; }
+.photo-selector button.active { color: #4b433d; border-color: #ff9a5c; }
+.actor-panel { background: #f3e7d3; border: 1px solid #c9bba647; }
+.actor-heading { color: #c9bba6; }
+.actor-heading b { color: #4b433d; }
+.actor-panel p { color: #c9bba6; }
+.actor-panel #actor-status { color: #c9bba6; }
+.joint-readout { color: #ff9a5c; }
+.actor-panel #grip-status { color: #4b433d; border-top: 1px solid #c9bba644; }
+.actor-panel #play-demo { border-color: #c9bba6; color: #4b433d; }
+#interaction-pointer { border: 1px solid #4b433d; background: #13121625; }
+#interaction-pointer i { background: #141217; }
+#interaction-pointer span { color: #4b433d; }
+#interaction-pointer.gripping { background: #1a191e44; border: 2px solid #4b433d; }
+#grip-hint { color: #0b0a0e; }
+#grip-hint small { color: #ff9a5c; }
+.improvement-strip { background: #f3e7d3; border: 1px solid #c9bba64a; }
+.improvement-strip>div>span { color: #ff9a5c; }
+.improvement-strip p { color: #4b433d; }
+.change-arrow { color: #ff9a5c; }
+.mapping-list { color: #c9bba6; }
+.mapping-list b { color: #4b433d; }
+.prototype-credit { color: #c9bba6; }
+.memory-effects { background: #f3e7d3; border: 1px solid #c9bba666; }
+.memory-effects-label>span { color: #c9bba6; }
+.memory-effects-label>p { color: #c9bba6; }
+.memory-effect-buttons button { border: 1px solid #c9bba6; background: #f3e7d3; color: #c9bba6; }
+.memory-effect-buttons button.active { background: #131216; border-color: #4b433d; color: #f3e7d3; }
+.memory-effect-buttons button[data-memory-style=lotus].active { background: #100f13; color: #f3e7d3; border-color: #4b433d; }
+
+/* cave-editorial.css */
+:root { --bg: #0d0c0f; --panel: #0b0a0e; --line: #f3e7d326; --muted: #c9bba6; --white: #f3e7d3; --cyan: #c9bba6; --amber: #c9bba6; }
+body { color: #f3e7d3; }
+body::selection { background: #161419; color: #f3e7d3; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible, [tabindex]:focus-visible { outline: 2px solid #c9bba6; }
+h1, h2, h3 { color: #f3e7d3; }
+.eyebrow { color: #c9bba6; }
+.case-nav { background: #0d0c0feb; }
+.back { color: #f3e7d3; }
+.case-nav nav a { color: #c9bba6; }
+.case-nav nav a:hover, .case-nav nav a.active { color: #f3e7d3; background: none; }
+.nav-meta { color: #c9bba6; }
+.skip { background: #f3e7d3; color: #0b0a0e; }
+.case-title-row h1>span { color: #c9bba6; }
+.case-title-row>p { color: #c9bba6; }
+.reference-photo { background: #17151a; }
+figcaption { color: #c9bba6; }
+figcaption a { border-bottom: 1px solid #f3e7d340; }
+figcaption a:hover { border-color: #f3e7d3; }
+.story-copy>.lead { color: #f3e7d3; }
+.story-copy>p { color: #c9bba6; }
+.cta { background: #0d0c0f; color: #f3e7d3; }
+.cta:hover { background: #121014; }
+.contribution-grid article { border-top: 1px solid #f3e7d328; }
+.contribution-grid article>span { color: #c9bba6; }
+.contribution-grid p { color: #c9bba6; }
+.source-note p { color: #c9bba6; }
+.source-note a { border-bottom: 1px solid #f3e7d345; }
+.source-note a:hover { border-color: #f3e7d3; }
+.related-project { border-top: 1px solid #f3e7d325; }
+.related-project p { color: #c9bba6; }
+.next-view { border-top: 1px solid #f3e7d325; background: none; }
+.next-view>span { color: #c9bba6; }
+.next-view>a>span { color: #f3e7d3; }
+.future-intro h1 span { color: #c9bba6; }
+.future-intro>p { color: #c9bba6; }
+.future-intro>p a { color: #f3e7d3; border-bottom: 1px solid #f3e7d360; }
+.interaction-bar .input-buttons button { background: none; color: #c9bba6; }
+.interaction-bar .input-buttons button::after { background: #f3e7d3; }
+.interaction-bar .input-buttons button.active { color: #f3e7d3; background: none; }
+.baseline-switch { background: #121014; }
+.baseline-switch button { color: #c9bba6; background: none; }
+.baseline-switch button.active { color: #f3e7d3; background: #0d0c0f; }
+.world-modes>button { border-top: 1px solid #f3e7d328; background: none; color: #c9bba6; }
+.world-modes>button:hover { color: #f3e7d3; }
+.world-modes>button.active { background: none; border-color: #f3e7d3; color: #f3e7d3; }
+.world-modes>button.active>span, .world-modes>button.active>b { color: #f3e7d3; }
+.memory-effects { background: none; }
+.memory-effects-label>span { color: #c9bba6; }
+.memory-effects-label>p { color: #c9bba6; }
+.memory-effect-buttons button { background: none; color: #c9bba6; }
+.memory-effect-buttons button.active, .memory-effect-buttons button[data-memory-style=lotus].active { color: #f3e7d3; background: none; border-color: #f3e7d3; }
+.memory-effect-buttons button:hover { color: #f3e7d3; }
+.photo-selector { color: #c9bba6; }
+.photo-selector>span { color: #c9bba6; }
+.photo-selector button { background: none; color: #c9bba6; }
+.photo-selector button.active { color: #f3e7d3; border-color: #f3e7d3; }
+.photo-selector button:hover { color: #f3e7d3; }
+.actor-panel { border-top: 1px solid #f3e7d322; border-bottom: 1px solid #f3e7d322; background: none; }
+.actor-heading { color: #c9bba6; }
+.actor-heading b { color: #c9bba6; }
+.actor-panel #hand-guide { background: #f3e7d3; }
+.actor-panel h3 { color: #f3e7d3; }
+.actor-panel #control-instructions { color: #c9bba6; }
+.actor-panel #actor-status { color: #c9bba6; }
+.actor-panel .joint-readout { color: #c9bba6; }
+.actor-panel #grip-status { color: #c9bba6; }
+.actor-panel #play-demo { color: #f3e7d3; background: #0d0c0f; }
+.actor-panel #play-demo:hover { background: #141318; }
+.actor-panel #stop-input { color: #c9bba6; border-color: #c9bba666; }
+.actor-panel .video-preview, .actor-panel:has(.video-preview:not([hidden])) .video-preview { background: #f3e7d3; }
+.actor-panel .video-preview>span { color: #4b433d; background: #f3e7d3bb; }
+.outline-button { color: #c9bba6; border: 1px solid #f3e7d335; background: none; }
+.outline-button:hover { background: #121115; border-color: #f3e7d360; }
+.inline-button { color: #c9bba6; border-color: #c9bba670; }
+.inline-button:hover { color: #f3e7d3; border-color: #f3e7d3; }
+.prototype-credit { color: #c9bba6; }
+.controls-fold { border-top: 1px solid #f3e7d325; border-bottom: 1px solid #f3e7d325; }
+.controls-fold>summary span { color: #c9bba6; }
+.control-block { background: none; }
+.control-title { color: #c9bba6; }
+.chip { color: #c9bba6; }
+.control-block>p:not(.small-note) { color: #c9bba6; }
+.mapping-list { color: #c9bba6; }
+.mapping-list b { color: #f3e7d3; }
+.control-block .small-note { color: #c9bba6; }
+.intent-buttons button { color: #c9bba6; }
+.intent-buttons button.active { color: #f3e7d3; background: none; border-color: #f3e7d3; }
+.slider-label { color: #c9bba6; }
+.slider-label output { color: #f3e7d3; }
+input[type=range] { accent-color: #c9bba6; }
+#command-form { border-bottom: 1px solid #f3e7d355; }
+#command-form input { background: none; color: #f3e7d3; }
+#command-form button { background: none; color: #f3e7d3; }
+#command-form input::placeholder { color: #c9bba6; }
+.command-examples button { color: #c9bba6; border-color: #c9bba660; }
+.voice-row select { background: transparent; border: 1px solid #f3e7d335; color: #c9bba6; }
+.technical-state { border-top: 1px solid #f3e7d325; border-bottom: 1px solid #f3e7d325; }
+.technical-state>summary { color: #c9bba6; }
+.technical-state pre { background: #121115!important; color: #c9bba6!important; }
+.how-intro h1 span { color: #c9bba6; }
+.how-intro>p { color: #c9bba6; }
+.pipeline { background: none; }
+.pipeline article { border-top: 1px solid #f3e7d325; }
+.pipeline article>span { color: #c9bba6; }
+.pipeline p { color: #c9bba6; }
+.pipeline code { color: #c9bba6; }
+.pipeline-arrow { color: #c9bba6; }
+.how-detail section>p { color: #c9bba6; }
+.how-detail pre { background: #121115; color: #c9bba6; }
+.how-detail section>.small-note { color: #c9bba6; }
+.implementation-list>div { border-top: 1px solid #f3e7d325; }
+.implementation-list dt { color: #f3e7d3; }
+.implementation-list dd { color: #c9bba6; }
+.xr-explainer { border-top: 1px solid #f3e7d325; background: none; }
+.xr-explainer p { color: #c9bba6; }
+.frontier-grid>article { border-top: 1px solid #f3e7d325; background: none; }
+.frontier-grid small { color: #c9bba6; }
+.frontier-grid p { color: #c9bba6; }
+.readiness { color: #c9bba6; }
+.frontier-grid a { color: #c9bba6; border-top: 1px solid #f3e7d320; }
+.frontier-grid .tech-footnote { color: #c9bba6; }
+.references { border-top: 1px solid #f3e7d325; }
+.references>a:not(.cta) { color: #c9bba6; }
+.references>a:not(.cta):hover { color: #f3e7d3; }
+.case-footer { border-top: 1px solid #f3e7d325; color: #c9bba6; }
+.case-footer a { color: #c9bba6; }
+.case-footer a:hover { color: #f3e7d3; }
+#interaction-pointer { background: #13121611; border-color: #c9bba699; }
+#interaction-pointer span { color: #4b433d; }
+#grip-hint small { color: #4b433d; }
+@media(max-width:700px) {
+  .actor-panel { background: none; }
+}
+.actor-panel #camera-message { color: #c9bba6; }

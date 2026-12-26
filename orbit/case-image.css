@@ -1,0 +1,67 @@
+/* Night colours for the image case pages. Loaded after game-fellow.css, image-detection.css; layout stays there. */
+
+/* game-fellow.css */
+:root { --paper: #0e0d10; --ink: #f3e7d3; --muted: #c9bba6; --line: #f3e7d32a; --lilac: #100f12; }
+a:focus-visible, button:focus-visible, video:focus-visible { outline: 2px solid #c9bba6; }
+.skip { background: #0d0c0f; }
+.case-nav { background: #0e0d10ed; }
+h1>span { color: #c9bba6; }
+figcaption a { border-bottom: 1px solid #f3e7d345; }
+.story-copy .lead, .paper-copy .lead { color: #f3e7d3; }
+.text-link { border-bottom: 1px solid #f3e7d365; }
+.project-facts dd { color: #c9bba6; }
+.chapter-body .chapter-lead { color: #f3e7d3; }
+.film-tabs button { background: none; color: #c9bba6; }
+.screen-pipeline li:not(:last-child):after { color: #c9bba6; }
+.implementation { background: #121115; }
+.implementation-intro { color: #c9bba6; }
+.behaviour-list li { border-top: 1px solid #f3e7d330; }
+.behaviour-list p { color: #c9bba6; }
+.implementation-note { border-top: 1px solid #f3e7d330; }
+.implementation-note p { color: #c9bba6; }
+.paper-status { border: 1px solid #c9bba650; color: #c9bba6; }
+.research-split span { color: #c9bba6; }
+.implementation-note a { border-bottom: 1px solid #c9bba665; }
+
+/* image-detection.css */
+.capstone-page { --paper: #0e0d10; --ink: #f3e7d3; --muted: #c9bba6; --line: #f3e7d329; --lilac: #121115; --accent: #6d5c50; --error: #ff9a5c; }
+.capstone-page ::selection { background: #17161b; color: #f3e7d3; }
+.capstone-page .case-nav { background: #0e0d10ef; }
+.project-subtitle>p { color: #c9bba6; }
+.demo-navigation button { background: none; }
+.demo-transcript summary { border-bottom: 1px solid #f3e7d338; }
+.demo-transcript summary:focus-visible { outline: 2px solid #c9bba6; }
+.branch-output { color: #c9bba6; }
+.flow-arrow { color: #c9bba6; }
+.fusion-flow>.fusion-output { color: #f3e7d3; }
+.case-still>img { background: #151418; }
+.saved-outputs .fused-output>span { color: #c9bba6; }
+.saved-outputs .fused-output>strong { color: #c9bba6; }
+.saved-outputs>.footnote { color: #c9bba6; }
+.results-section { background: #121115; }
+.headline-metric p { color: #c9bba6; }
+.evaluation-context>p { color: #c9bba6; }
+.metrics-table caption { color: #c9bba6; }
+.metrics-table th, .metrics-table td { border-top: 1px solid #f3e7d32a; }
+.metrics-table thead th { color: #c9bba6; }
+.metrics-table tr:last-child>* { border-bottom: 1px solid #f3e7d32a; }
+.metrics-table .fusion-metric td { color: #c9bba6; }
+.explanation-note { border-top: 1px solid #f3e7d32a; }
+.explanation-note>.eyebrow { color: #c9bba6; }
+.explanation-note>p { color: #c9bba6; }
+.audit-copy h3>strong { color: #c9bba6; }
+.audit-row>div:first-child>span { color: #c9bba6; }
+.audit-track { background: #0d0c0f; }
+.audit-track:after { border: 1px solid #f3e7d320; }
+.audit-correct { background: #26242c; }
+.correct-key { background: #26242c; }
+.media-status { color: #c9bba6; }
+.sample-cta { background: #f3e7d3; color: #0b0a0e; }
+.sample-cta:hover { background: #f3e7d3; color: #0b0a0e; }
+.sample-demo { background: #111014; }
+.sample-demo p { color: #c9bba6; }
+.sample-demo-actions button { border: 1px solid #c9bba6; background: #0d0c0f; color: #f3e7d3; }
+.sample-demo-actions button[aria-pressed=true] { background: #18171c; border-color: #c9bba6; }
+.sample-demo :focus-visible, .sample-cta:focus-visible { outline: 2px solid #c9bba6; }
+#sample-prediction { color: #f3e7d3; }
+#sample-frame { background: #141318; }

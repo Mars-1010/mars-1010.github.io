@@ -1,0 +1,23 @@
+/* Night colours for the coursework case pages. Loaded after style.css, coursework.css, signal-box.css; layout stays there. */
+
+/* style.css */
+:root { --paper: #0e0d10; --ink: #f3e7d3; --muted: #c9bba6; --line: #4b433d; --accent: #141318; }
+a:focus-visible, button:focus-visible, input:focus-visible, [tabindex]:focus-visible, summary:focus-visible { outline: 2px solid #ff9a5c; }
+.skip { background: #0d0c0f; }
+.brand span { color: #c9bba6; }
+.header-contact>span { color: #0b0a0e; }
+.scroll-mark { border: 1px solid #c9bba6; }
+.art-caption { color: #c9bba6; }
+.project-arrow { border: 1px solid #c9bba670; }
+.text-link { border-bottom: 1px solid #c9bba6; background: none; }
+input[type=range] { accent-color: #c9bba6; }
+footer { background: #17151a; }
+@media(max-width:700px) {
+  .header nav { border-top: 1px solid #4b433d; }
+}
+
+/* coursework.css */
+.coursework-cover figcaption, .coursework-plot figcaption, .coursework-note { color: #f3e7d3; }
+
+/* signal-box.css */
+.signal-photo figcaption { color: #f3e7d3; }

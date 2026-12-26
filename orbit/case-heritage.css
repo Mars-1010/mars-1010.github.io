@@ -1,0 +1,106 @@
+/* Night colours for the heritage case pages. Loaded after game-fellow.css, heritage.css, heritage-windows.css, case-summary.css; layout stays there. */
+
+/* game-fellow.css */
+:root { --paper: #0e0d10; --ink: #f3e7d3; --muted: #c9bba6; --line: #f3e7d32a; --lilac: #100f12; }
+a:focus-visible, button:focus-visible, video:focus-visible { outline: 2px solid #c9bba6; }
+.skip { background: #0d0c0f; }
+.case-nav { background: #0e0d10ed; }
+h1>span { color: #c9bba6; }
+figcaption a { border-bottom: 1px solid #f3e7d345; }
+.story-copy .lead, .paper-copy .lead { color: #f3e7d3; }
+.text-link { border-bottom: 1px solid #f3e7d365; }
+.project-facts dd { color: #c9bba6; }
+.chapter-body .chapter-lead { color: #f3e7d3; }
+.film-tabs button { background: none; color: #c9bba6; }
+.screen-pipeline li:not(:last-child):after { color: #c9bba6; }
+.implementation { background: #121115; }
+.implementation-intro { color: #c9bba6; }
+.behaviour-list li { border-top: 1px solid #f3e7d330; }
+.behaviour-list p { color: #c9bba6; }
+.implementation-note { border-top: 1px solid #f3e7d330; }
+.implementation-note p { color: #c9bba6; }
+.paper-status { border: 1px solid #c9bba650; color: #c9bba6; }
+.research-split span { color: #c9bba6; }
+.implementation-note a { border-bottom: 1px solid #c9bba665; }
+
+/* heritage.css */
+.building-switch button { background: none; color: #c9bba6; }
+.building-switch button.active { color: #f3e7d3; border-bottom-color: #f3e7d3; }
+.model-stage { background: radial-gradient(ellipse at 50% 70%,#131216,#111014 60%,#131116); }
+.stage-top p { color: #c9bba6; }
+.circle-button { border: 1px solid #c9bba651; background: none; color: #c9bba6; }
+.mode-buttons button { border-bottom: 1px solid #c9bba636; background: transparent; color: #c9bba6; }
+.mode-buttons button.active { color: #f3e7d3; }
+.model-range output { color: #c9bba6; }
+.detail-button { background: none; border-bottom: 1px solid #c9bba660; color: #f3e7d3; }
+.part-caption p { color: #c9bba6; }
+.stage-bottom { color: #c9bba6; }
+.stage-bottom button { border-bottom: 1px solid #c9bba665; background: none; color: #c9bba6; }
+.stage-bottom button[aria-pressed=true] { color: #f3e7d3; border-color: #f3e7d3; }
+.part-buttons button { background: none; color: #c9bba6; }
+.part-buttons button.active { color: #f3e7d3; border-bottom-color: #f3e7d3; }
+.below-stage>p { color: #c9bba6; }
+.model-note { color: #c9bba6; }
+.hand-preview { background: #0d0c0f; }
+.hand-preview span { color: #c9bba6; }
+#model-loading { color: #c9bba6; }
+.daci-reference img { background: #141318; }
+.construction-copy>p { color: #c9bba6; }
+.window-section { background: #121115; }
+.window-intro { color: #c9bba6; }
+.reflection .reflection-note { color: #c9bba6; }
+.heritage-page .case-footer { background: none; }
+.model-stage.particle-view { background: radial-gradient(ellipse at 50% 70%,#f3e7d3,#f3e7d3 70%); }
+.particle-view .stage-top h2, .particle-view .part-caption h3 { color: #0b0a0e; }
+.particle-view .eyebrow, .particle-view .stage-top p, .particle-view .part-caption p, .particle-view .stage-bottom, .particle-view .stage-bottom button, .particle-view .mode-buttons button, .particle-view .detail-button, .particle-view .model-range label, .particle-view .circle-button { color: #c9bba6; }
+.particle-view .mode-buttons button.active { color: #0b0a0e; }
+.particle-view .mode-buttons button, .particle-view .detail-button, .particle-view .stage-bottom button { border-color: #c9bba640; }
+.particle-view .model-range output { color: #4b433d; }
+
+/* heritage-windows.css */
+.window-lab { --wl-paper: #18171c; --wl-ink: #f3e7d3; --wl-muted: #c9bba6; --wl-line: #f3e7d32d; }
+.wl-stage { background: radial-gradient(ellipse at var(--wl-light-x) 36%,#100f12 0,#18161c 45%,#201e25 100%); }
+.wl-stage:before { background: repeating-linear-gradient(112deg,transparent 0 90px,#0d0c0f10 91px 145px,transparent 146px 180px); }
+.wl-cast-shadow { color: #f3e7d3; }
+.wl-member-edge { stroke: #f3e7d3; }
+.wl-member-face { stroke: var(--wl-wood,#ff9a5c); }
+.wl-member-glint { stroke: #ff9a5c; }
+.wl-unit-selected .wl-member-face { stroke: #4b433d; }
+.wl-unit-selected .wl-member-glint { stroke: #0b0a0e; }
+.wl-unit-selected .wl-member-edge { stroke: #c9bba6; }
+.wl-trace-parts [data-family=diagonal] .wl-member-face { stroke: #ff9a5c; }
+.wl-trace-parts [data-family=petal] .wl-member-face, .wl-trace-parts [data-family=curved] .wl-member-face { stroke: #c9bba6; }
+.wl-trace-parts [data-family=horizontal] .wl-member-face { stroke: #c9bba6; }
+.wl-trace-parts [data-family=vertical] .wl-member-face { stroke: #ff9a5c; }
+.wl-trace-parts .wl-unit-selected .wl-member-face { stroke: #0b0a0e; }
+.wl-stage-caption { color: #c9bba6; }
+.wl-reference-toggle { border-bottom: 1px solid #f3e7d370; background: none; color: #f3e7d3; }
+.wl-reference img { border: 12px solid #0b0a0e; }
+.wl-reference figcaption { color: #f3e7d3; }
+.wl-hover-caption { color: #c9bba6; }
+.wl-has-selection .wl-hover-caption { color: #c9bba6; }
+.wl-index { color: #c9bba6; }
+.wl-cn { color: #c9bba6!important; }
+.wl-copy { color: #c9bba6!important; }
+.wl-parts { background: none; color: #f3e7d3; }
+.wl-parts>span { color: #c9bba6; }
+.wl-parts[aria-pressed=true] { color: #c9bba6; }
+.wl-range>span:first-child { color: #f3e7d3; }
+.wl-range small { color: #c9bba6; }
+.wl-range output { color: #c9bba6; }
+.wl-range input { background: transparent; accent-color: #c9bba6; }
+.wl-range input::-webkit-slider-runnable-track { background: #2d2a34; }
+.wl-range input::-moz-range-track { background: #2d2a34; }
+.wl-range input::-webkit-slider-thumb { border: 1px solid #c9bba6; background: #0d0c0f; }
+.wl-range input::-moz-range-thumb { border: 1px solid #c9bba6; background: #0d0c0f; }
+.wl-range input:focus-visible { outline: 1px solid #c9bba6; }
+.wl-range-ends small { color: #c9bba6; }
+.wl-unit-caption { color: #c9bba6!important; }
+.wl-keyboard { color: #c9bba6!important; }
+.wl-motif { background: none; color: #c9bba6; }
+.wl-motif:after { background: #6d5c50; }
+.wl-motif:hover { color: #f3e7d3; }
+.wl-motif.active { color: #c9bba6; }
+.wl-motif-thumb { background: #1b191f; }
+.wl-note { color: #c9bba6!important; }
+.window-lab button:focus-visible, .wl-stage:focus-visible { outline: 2px solid #c9bba6; }
