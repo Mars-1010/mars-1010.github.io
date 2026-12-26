@@ -1,57 +1,162 @@
 <!doctype html>
 <html lang="en" translate="no">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f0f0ed"><meta name="google" content="notranslate">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#0b0a0e"><meta property="og:title" content="Jianxuan Shao — Spatial Interaction &amp; HCI"><meta property="og:image" content="https://mars-1010.github.io/assets/orbit/share.jpg"><meta name="google" content="notranslate">
 <title>Jianxuan Shao — Spatial Interaction & HCI</title>
 <meta name="description" content="Selected work by Jianxuan Shao in architecture, immersive media and human–computer interaction.">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="work-cards.css?v=1"><link rel="stylesheet" href="assistant-study.css">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="orbit/orbit.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="header">
-<a href="#" class="brand" aria-label="Jianxuan Shao home">Jianxuan<br>Shao<span>.</span></a>
-<nav aria-label="Main navigation"><a href="#work">Work <span>09</span></a><a href="#research">Research</a><a href="#about">About</a></nav>
-<a class="header-contact" href="mailto:jsha0336@uni.sydney.edu.au">Let’s talk <span aria-hidden="true">↗</span></a>
+<canvas id="sky" aria-hidden="true"></canvas>
+<header class="top">
+  <a href="#" class="brand">Jianxuan Shao</a>
+  <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#research">Research</a><a href="#playground">Play</a><a href="#about">About</a></nav>
+  <a class="mail" href="mailto:jsha0336@uni.sydney.edu.au">Write to me</a>
 </header>
 <main id="main">
-<section class="intro" aria-labelledby="intro-title">
-<div class="intro-kicker"><span>JIANXUAN SHAO</span><span>SYDNEY, AUSTRALIA</span></div>
-<h1 id="intro-title">Architecture, immersive<br>media <span class="intro-amp">&</span> interaction.</h1>
-<div class="intro-bottom"><a href="#work" class="scroll-link"><span class="scroll-mark" aria-hidden="true">↓</span> Scroll to explore</a><p>With a background in architecture and computer science,<br>I explore how people interact with spaces and AI.</p></div>
-</section>
-<section id="assistant" class="hero-world presence-stage" aria-labelledby="presence-title" tabindex="0" role="group" aria-describedby="presence-instructions">
-<canvas id="hero-canvas" aria-hidden="true"></canvas>
-<div class="presence-top"><span>PERSONAL AI / 001</span><span>MOTION STUDY · 2026</span></div>
-<div class="presence-title"><h2 id="presence-title">Presence.</h2><p>Personal AI, in motion.</p></div>
-<div class="presence-bottom"><p id="presence-instructions">Move to explore. <span>Hold to gather.</span></p><div class="presence-controls"><button id="presence-reform" type="button" aria-label="Let the form unfold again">Reform <span aria-hidden="true">↗</span></button><button id="motion-toggle" type="button" aria-pressed="false">Pause motion Ⅱ</button></div></div>
-<p id="presence-status" class="presence-sr" role="status" aria-live="polite"></p><p class="presence-keyboard">Arrow keys to move. Hold Space to gather; release to unfold.</p>
-</section>
-<div class="assistant-direction"><p>A motion study for a future personal assistant — one that can understand a request, remember a preference, and act in context.</p><a href="#research">Research direction <span aria-hidden="true">↗</span></a></div>
-<div class="under-hero"><span>Architecture → immersive media → HCI</span><span>Selected work & ongoing explorations / 2021–2026</span></div>
 
-<section id="work" class="section work-section" aria-labelledby="work-title">
-<div class="section-top"><span class="eyebrow">01 / SELECTED WORK</span><span class="micro">INSTALLATIONS, PROTOTYPES & STUDIES</span></div>
-<div class="section-heading"><h2 id="work-title">A few things<br>I’ve worked on.</h2><span class="section-count">(09)</span></div>
-<div id="project-list" class="project-list"></div>
+<section class="opening" id="opening" data-station="0" data-ring="1" aria-labelledby="opening-title">
+  <h1 id="opening-title">From timber halls to rooms of light.</h1>
+  <p>I’m Jianxuan Shao. I studied architecture, worked on immersive exhibitions, and now explore how people share a space with AI.</p>
+  <div class="opening-foot">
+    <p id="hold-hint">Press and hold the sky to gather the ring.</p>
+    <button id="motion-toggle" type="button" aria-pressed="false">Pause motion</button>
+  </div>
 </section>
 
-<section id="research" class="section research-section" aria-labelledby="research-title">
-<div class="section-top"><span class="eyebrow">02 / RESEARCH</span><span class="micro">DOCTORAL RESEARCH PROPOSAL</span></div>
-<div class="research-layout"><h2 id="research-title">Working together<br><em>in changing spaces.</em></h2><div class="research-copy"><p class="research-lead">How can a personal AI understand what we are doing and keep working with us as things change?</p><p>I want to develop assistants that share an understanding of an activity and take useful action. My proposed research connects the objects we refer to, the spatial relationships we want, and the actions an assistant is preparing to take, so we can inspect and revise that connection together.</p><p class="research-note">The proposal begins with an exhibition workspace. My earlier browser study explores previews and user control; Unity development, headset testing and participant evaluation are the next steps.</p><a class="text-link research-demo-link" href="spatial-boundaries.html#workspace">Earlier interaction study <span>↗</span></a><a class="text-link" href="assets/Jianxuan_Shao_RP.pdf?v=20261028-v6" target="_blank" rel="noopener">Read the proposal <span>↗</span></a><a class="text-link" href="assets/Jianxuan_Shao_RP.docx?v=20261028-v6" download>Word version <span>↓</span></a></div></div>
-<div class="research-questions"><article><span>01</span><h3>Establish shared intent</h3><p>Connect speech and pointing to the objects and spatial relationships a task depends on.</p></article><article><span>02</span><h3>Revise an action</h3><p>Inspect a proposed change and correct its target, destination or orientation before execution.</p></article><article><span>03</span><h3>Continue as things change</h3><p>Update affected actions while keeping agreements that still make sense.</p></article></div>
+<section class="works" id="work" aria-labelledby="work-title">
+  <div class="works-head" data-station="0" data-ring=".55">
+    <h2 id="work-title">Ten projects, each made of points.</h2>
+    <ol class="index">
+      <li><a href="#work-immersive"><span>Damo Cave</span><span>2023</span></a></li>
+      <li><a href="#work-heritage"><span>Daci Pavilion &amp; Geyuan Temple</span><span>2021</span></a></li>
+      <li><a href="#work-game"><span>Game Fellow</span><span>2025</span></a></li>
+      <li><a href="#work-capstone"><span>AI Image Detection</span><span>2026</span></a></li>
+      <li><a href="#work-boundaries"><span>Boundaries</span><span>2026</span></a></li>
+      <li><a href="#work-signal-box"><span>Signal Box</span><span>2026</span></a></li>
+      <li><a href="#work-mhealth"><span>Information in Motion</span><span>2026</span></a></li>
+      <li><a href="#work-android-security"><span>Tracing a Session Token</span><span>2026</span></a></li>
+      <li><a href="#work-pathmnist"><span>Reading Tissue Images</span><span>2026</span></a></li>
+      <li><a href="#work-electricity-replay"><span>Replaying the Grid</span><span>2026</span></a></li>
+    </ol>
+  </div>
+  <article class="work" id="work-immersive" data-project="immersive">
+    <h3><a href="cave.html">Damo Cave</a></h3>
+    <p class="say">I worked on lighting, projection and spatial design for an immersive cave in Nanjing. Later I went back to it in the browser, to see how a hand or a body could move the light.</p>
+    <p class="facts">Interactive media intern, Fengyuzhu<br>2023</p>
+    <a class="plate" href="cave.html" tabindex="-1" aria-hidden="true"><img src="assets/orbit/thumb-cave.webp" width="560" height="242" alt="" loading="lazy"></a>
+    <a class="go" href="cave.html">Open Damo Cave <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="work" id="work-heritage" data-project="heritage">
+    <h3><a href="heritage.html">Daci Pavilion &amp; Geyuan Temple</a></h3>
+    <p class="say">Two historic timber buildings, measured and drawn in CAD and Rhino. The hall of points here is sampled from my browser study of Wenshu Hall.</p>
+    <p class="facts">Survey and reconstruction team, Hebei University<br>2021</p>
+    <a class="plate" href="heritage.html" tabindex="-1" aria-hidden="true"><img src="assets/orbit/thumb-heritage.webp" width="560" height="322" alt="" loading="lazy"></a>
+    <a class="go" href="heritage.html">Open Daci Pavilion &amp; Geyuan Temple <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="work" id="work-game" data-project="game">
+    <h3><a href="game-fellow.html">Game Fellow</a></h3>
+    <p class="say">It began as a companion that follows and fetches. Now it flies beside you in Galaga, and asks when a teammate helps and when it gets in the way.</p>
+    <p class="facts">Prototype development and research writing<br>2025, ongoing</p>
+    <a class="plate" href="game-fellow.html" tabindex="-1" aria-hidden="true"><img src="assets/orbit/thumb-game.webp" width="404" height="282" alt="" loading="lazy"></a>
+    <a class="go" href="game-fellow.html">Open Game Fellow <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="work" id="work-capstone" data-project="capstone">
+    <h3><a href="image-detection.html#samples">AI Image Detection</a></h3>
+    <p class="say">Three branches look at one image and judge, separately, whether it is real or generated. Of the 51 errors in the final test, 45 fell where the branches disagreed.</p>
+    <p class="facts">Direct baseline, output audits and disagreement analysis, team of eight<br>2026</p>
+    <a class="plate" href="image-detection.html#samples" tabindex="-1" aria-hidden="true"><img src="assets/orbit/thumb-capstone.webp" width="560" height="274" alt="" loading="lazy"></a>
+    <a class="go" href="image-detection.html#samples">Open AI Image Detection <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="work" id="work-boundaries" data-project="boundaries">
+    <h3><a href="spatial-boundaries.html">Boundaries</a></h3>
+    <p class="say">An assistant proposes a new layout. You decide what it may not touch. Pin a panel, or draw an area where its help should pause.</p>
+    <p class="facts">Interaction design and prototype development<br>2026</p>
+    <a class="go" href="spatial-boundaries.html">Open Boundaries <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="work" id="work-signal-box" data-project="signal-box">
+    <h3><a href="signal-box.html">Signal Box</a></h3>
+    <p class="say">Waiting to hear back about a job is quiet. This box answers with another applicant’s story, on a printed card. I built it, tested it and then revised it.</p>
+    <p class="facts">Interviews, physical prototype, website and evaluation, University of Sydney<br>2026</p>
+    <a class="plate" href="signal-box.html" tabindex="-1" aria-hidden="true"><img src="assets/orbit/thumb-signal.webp" width="506" height="560" alt="" loading="lazy"></a>
+    <a class="go" href="signal-box.html">Open Signal Box <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="work" id="work-mhealth" data-project="mhealth">
+    <h3><a href="mhealth-information.html">Information in Motion</a></h3>
+    <p class="say">How much does the arm know about the ankle, walking and running? Two estimators of the same shared information pointed in opposite directions.</p>
+    <p class="facts">Signal processing and statistical analysis, individual study<br>2026</p>
+    <a class="go" href="mhealth-information.html">Open Information in Motion <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="work" id="work-android-security" data-project="android-security">
+    <h3><a href="android-session-security.html">Tracing a Session Token</a></h3>
+    <p class="say">Sixteen characters keep a user signed in. We traced them back to their random generator and, in a controlled emulator test, reproduced every one.</p>
+    <p class="facts">Code inspection and verification, team project<br>2026</p>
+    <a class="go" href="android-session-security.html">Open Tracing a Session Token <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="work" id="work-pathmnist" data-project="pathmnist">
+    <h3><a href="pathmnist-classification.html">Reading Tissue Images</a></h3>
+    <p class="say">Nine tissue types, each image only 28 × 28 pixels. Three models took the same test. The convolutional network led with 78.58% accuracy, and struggled most with stroma.</p>
+    <p class="facts">Data preparation, model development and evaluation<br>2026</p>
+    <a class="go" href="pathmnist-classification.html">Open Reading Tissue Images <span aria-hidden="true">→</span></a>
+  </article>
+  <article class="work" id="work-electricity-replay" data-project="electricity-replay">
+    <h3><a href="replaying-the-grid.html">Replaying the Grid</a></h3>
+    <p class="say">One recorded week of Australia’s electricity market, sent again message by message. Each light stands where one of the 356 facilities does.</p>
+    <p class="facts">Data pipeline, MQTT replay and map, group assignment<br>2026</p>
+    <a class="plate" href="replaying-the-grid.html" tabindex="-1" aria-hidden="true"><img src="assets/orbit/thumb-grid.webp" width="560" height="269" alt="" loading="lazy"></a>
+    <a class="go" href="replaying-the-grid.html">Open Replaying the Grid <span aria-hidden="true">→</span></a>
+  </article>
 </section>
 
-<section id="playground" class="playground-section" aria-labelledby="play-title">
-<div class="section-top"><span class="eyebrow">03 / PLAYGROUND</span><span class="micro">A BROWSER EXPERIMENT</span></div>
-<div class="play-heading"><h2 id="play-title">Play with form.</h2><p>Drag to rotate. Open the form.<br>Or move it with your hand.</p></div>
-<div class="lab"><div class="lab-stage" tabindex="0" role="group" aria-label="Interactive particle experiment. Drag to rotate or use left and right arrow keys."><canvas id="lab-canvas"></canvas><div class="lab-stage-top"><span id="scene-label">01 / HERITAGE FORM</span><span id="input-label">POINTER INPUT</span></div><div class="lab-stage-bottom"><span id="scene-caption">Procedural architectural form study</span><button class="mini-button" id="reset-lab">Reset ↺</button></div><video id="camera-preview" autoplay muted playsinline aria-label="Local mirrored camera preview" hidden></video></div>
-<aside class="lab-controls"><div class="scene-options" role="group" aria-label="Choose particle scene"><button data-scene="temple" class="active" aria-pressed="true"><small>01</small><span>Heritage form</span><b aria-hidden="true">↗</b></button><button data-scene="cave" aria-pressed="false"><small>02</small><span>Immersive space</span><b aria-hidden="true">↗</b></button><button data-scene="field" aria-pressed="false"><small>03</small><span>Particle field</span><b aria-hidden="true">↗</b></button></div><label class="range-label" for="dispersion">Open the form <output id="dispersion-value">18%</output></label><input id="dispersion" type="range" min="0" max="100" value="18"><div class="gesture-box"><h3>Use your hand.</h3><p>Move your palm to rotate. Pinch your thumb and index finger to gather the particles.</p><button class="text-link" id="camera-toggle">Start camera <span>↗</span></button><p id="camera-status" class="status" role="status" aria-live="polite">Camera off · pointer and keyboard ready</p><details class="camera-info"><summary>About camera use</summary><p>Optional. Frames are processed in this browser, not uploaded. Model files load from Google and jsDelivr. The camera stops when you leave this page or hide the tab.</p></details></div><p class="lab-note">Procedural studies, separate from the original project records.</p></aside></div>
+<section class="research" id="research" data-station="1" data-ring=".8" aria-labelledby="research-title">
+  <div class="column">
+    <h2 id="research-title">When the room changes, stay in step.</h2>
+    <p class="lead">How can a personal AI understand what we are doing, and keep working with us as things change?</p>
+    <p>I want to develop assistants that share an understanding of an activity and take useful action. My proposed research connects the objects we refer to, the spatial relationships we want, and the actions an assistant is preparing to take, so we can inspect and revise that connection together.</p>
+    <dl class="questions">
+      <div><dt>Establish shared intent</dt><dd>Connect speech and pointing to the objects and spatial relationships a task depends on.</dd></div>
+      <div><dt>Revise an action</dt><dd>Inspect a proposed change and correct its target, destination or orientation before it happens.</dd></div>
+      <div><dt>Continue as things change</dt><dd>Update the actions that are affected, and keep the agreements that still make sense.</dd></div>
+    </dl>
+    <p class="quiet">The proposal begins with an exhibition workspace. My earlier browser study explores previews and user control. Unity development, headset testing and participant evaluation are the next steps.</p>
+    <p class="links"><a href="assets/Jianxuan_Shao_RP.pdf?v=20261028-v6" target="_blank" rel="noopener">Read the proposal (PDF)</a><a href="assets/Jianxuan_Shao_RP.docx?v=20261028-v6" download>Word version</a><a href="spatial-boundaries.html#workspace">Try the earlier study</a></p>
+  </div>
 </section>
 
-<section id="about" class="section about-section" aria-labelledby="about-title"><div class="section-top"><span class="eyebrow">04 / ABOUT</span><span class="micro">JIANXUAN SHAO</span></div><div class="about-layout"><h2 id="about-title">A background<br>in architecture.<br><span>A focus on HCI.</span></h2><div class="about-copy"><p class="large-copy">I’m Jianxuan, a Master of Computer Science student at the University of Sydney.</p><p>I studied architecture at Hebei University before working on immersive exhibition projects at Fengyuzhu. My experience includes CAVE projection, touch and radar interaction, and VR/AR visualisation.</p><p>I’m now exploring spatial interaction and context-aware AI through prototypes and a research proposal in HCI. I expect to complete my master’s degree in December 2026.</p><a href="assets/Jianxuan_Shao_CV.pdf?v=20261028-v5" class="text-link" target="_blank" rel="noopener">View my CV <span>↗</span></a></div></div><div class="timeline"><div><span>2025 — PRESENT</span><h3>University of Sydney</h3><p>Master of Computer Science<br>Data Science and AI</p></div><div><span>2023 — 2024</span><h3>Fengyuzhu</h3><p>Interactive media internship<br>Immersive exhibition delivery</p></div><div><span>2018 — 2023</span><h3>Hebei University</h3><p>Bachelor of Engineering<br>Architecture</p></div></div></section>
+<section class="play" id="playground" data-station="1" data-ring=".22" aria-labelledby="play-title">
+  <div class="play-head"><h2 id="play-title">Take one apart.</h2><p>Drag to turn it, slide to open it, or use your own hand in front of a camera.</p></div>
+  <div class="lab-stage" tabindex="0" role="group" aria-label="Interactive particle experiment. Drag to rotate, or use the arrow keys to rotate and open."><canvas id="lab-canvas"></canvas><video id="camera-preview" autoplay muted playsinline aria-label="Local mirrored camera preview" hidden></video></div>
+  <div class="lab-controls">
+    <div class="scene-options" role="group" aria-label="Choose particle form"><button type="button" data-scene="heritage" aria-pressed="true">Timber hall</button><button type="button" data-scene="immersive" aria-pressed="false">Projected cave</button><button type="button" data-scene="capstone" aria-pressed="false">Blossom</button></div>
+    <div class="range"><label for="dispersion">Open the form</label><output id="dispersion-value" for="dispersion">0%</output><input id="dispersion" type="range" min="0" max="100" value="0"></div>
+    <div class="hand"><button type="button" id="camera-toggle">Use my hand</button><button type="button" id="reset-lab">Reset</button></div>
+    <p id="camera-status" role="status" aria-live="polite">Camera off. Pointer and keyboard are ready.</p>
+    <details><summary>About camera use</summary><p>Optional. Move your palm to rotate, and pinch thumb and index finger to gather the points. Frames are processed in this browser and are not uploaded. Model files load from Google and jsDelivr. The camera stops when you leave this page or hide the tab.</p></details>
+  </div>
+</section>
 
-<footer id="contact"><div class="footer-top"><div class="footer-small"><span class="eyebrow">HAVE SOMETHING IN MIND?</span><a href="mailto:jsha0336@uni.sydney.edu.au">jsha0336@uni.sydney.edu.au</a></div><a class="footer-title" href="mailto:jsha0336@uni.sydney.edu.au">Let’s talk<span aria-hidden="true">↗</span></a></div><div class="footer-bottom"><span>© 2026 JIANXUAN SHAO</span><a href="assets/Jianxuan_Shao_CV.pdf?v=20261028-v5" target="_blank" rel="noopener">CV ↗</a><a href="https://www.linkedin.com/in/jianxuan-shao-374b03378" target="_blank" rel="noopener">LINKEDIN ↗</a><a href="#">BACK TO TOP ↑</a></div></footer>
+<section class="about" id="about" data-station="2" data-ring=".14" aria-labelledby="about-title">
+  <h2 id="about-title">An architect’s training, turned towards interaction.</h2>
+  <div class="about-copy">
+    <p class="lead">I’m a Master of Computer Science student at the University of Sydney, and expect to finish in December 2026.</p>
+    <p>I studied architecture at Hebei University, then worked on immersive exhibition projects at Fengyuzhu, with CAVE projection, touch and radar interaction, and VR/AR visualisation. I’m now exploring spatial interaction and context-aware AI through prototypes and a research proposal in HCI.</p>
+    <p class="links"><a href="assets/Jianxuan_Shao_CV.pdf?v=20261028-v5" target="_blank" rel="noopener">View my CV (PDF)</a></p>
+  </div>
+  <ol class="path">
+    <li><span>2018 to 2023</span><h3>Hebei University</h3><p>Bachelor of Engineering, Architecture</p></li>
+    <li><span>2023 to 2024</span><h3>Fengyuzhu</h3><p>Interactive media internship, immersive exhibition delivery</p></li>
+    <li><span>2025 to now</span><h3>University of Sydney</h3><p>Master of Computer Science, Data Science and AI</p></li>
+  </ol>
+</section>
 </main>
-<dialog id="project-dialog" aria-labelledby="dialog-title"><button class="dialog-close" aria-label="Close project">Close <span aria-hidden="true">×</span></button><div id="dialog-content"></div></dialog>
-<script type="module" src="app.js?v=20261109-grid-replay-v2"></script>
+
+<footer class="close" id="contact" data-station="2" data-ring="1">
+  <h2>Have something in mind?</h2>
+  <a class="address" href="mailto:jsha0336@uni.sydney.edu.au">jsha0336@uni.sydney.edu.au</a>
+  <div class="close-foot"><span>© 2026 Jianxuan Shao, Sydney</span><a href="assets/Jianxuan_Shao_CV.pdf?v=20261028-v5" target="_blank" rel="noopener">CV</a><a href="https://www.linkedin.com/in/jianxuan-shao-374b03378" target="_blank" rel="noopener">LinkedIn</a><a href="#">Back to top</a></div>
+</footer>
+<script type="module" src="orbit/main.js"></script>
 </body></html>

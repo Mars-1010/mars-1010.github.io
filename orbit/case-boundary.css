@@ -1,0 +1,80 @@
+/* Night colours for the boundary case pages. Loaded after boundary.css, case-summary.css; layout stays there. */
+
+/* boundary.css */
+:root { --paper: #0e0d10; --ink: #f3e7d3; --muted: #c9bba6; --line: #4b433d; --purple: #c9bba6; --lavender: #141217; --gold: #ff9a5c; }
+button { background: none; }
+a:focus-visible, button:focus-visible, select:focus-visible, summary:focus-visible, canvas:focus-visible { outline: 2px solid #c9bba6; }
+.skip { background: #0d0c0f; }
+.enter-link span { border: 1px solid #c9bba6; }
+.workspace { background: #121115; }
+.stage-switch>button { border-bottom: 1px solid #c9bba6; }
+.scene-shell { background: #121115; border: 1px solid #4b433d; }
+.scene-top { color: #f3e7d3; }
+.view-buttons { background: #0d0c0fd9; border: 1px solid #4b433d; }
+.view-buttons button[aria-pressed=true] { background: #161419; color: #f3e7d3; }
+.scene-bottom { color: #c9bba6; }
+.scene-word { color: #c9bba62b; }
+.scene-toolbar { border-bottom: 1px solid #4b433d; }
+.tools button.active { border-color: #c9bba6; }
+.panel-picker button[aria-pressed=true] { border-color: #c9bba6; background: #0d0c0f; }
+.region-access { border-bottom: 1px solid #4b433d; color: #f3e7d3; }
+.region-access button { border-bottom: 1px solid #c9bba6; }
+.scene-feedback { color: #f3e7d3; }
+.decision-top { color: #c9bba6; }
+.live-dot:before { background: #6d5c50; }
+.section-mini { color: #c9bba6; }
+.suggestion-section>p { color: #c9bba6; }
+.solid { background: #f3e7d3; color: #0b0a0e; }
+.line-button { border-bottom: 1px solid #c9bba6; }
+.outcome-note { color: #f3e7d3; }
+.outcome-note[data-kind=offered] { color: #c9bba6; }
+.protect-section { border-top: 1px solid #4b433d; }
+.small-copy { color: #c9bba6; }
+.pin-button { border-bottom: 1px solid #4b433d; }
+.pin-button>span { color: #ff9a5c; }
+.boundary-editor { background: #0f0f12; }
+.boundary-editor select { background: #0d0c0f; border: 1px solid #4b433d; }
+.replace-note { color: #ff9a5c; }
+.boundary-summary i { background: #2b2932; }
+.boundary-summary.active i { background: #d97a45; }
+.boundary-summary p { color: #c9bba6; }
+.decision-bottom { border-top: 1px solid #4b433d; }
+.try-strip { border-top: 1px solid #4b433d; }
+.try-strip>span { color: #c9bba6; }
+.try-strip>p>span { color: #c9bba6; }
+.try-strip>button { border-bottom: 1px solid #c9bba6; }
+.event-drawer { border-top: 1px solid #4b433d; }
+.event-drawer summary small { color: #c9bba6; }
+.event-drawer summary>span:last-child { color: #c9bba6; }
+.log-heading { color: #c9bba6; }
+.log-heading button { border-bottom: 1px solid #c9bba6; }
+.event-drawer li { border-top: 1px solid #4b433d; }
+.event-drawer time { color: #c9bba6; }
+.event-drawer code { color: #c9bba6; }
+.idea-layout>div p { color: #c9bba6; }
+.text-link { border-bottom: 1px solid #c9bba6; }
+.project-notes { border-top: 1px solid #4b433d; }
+.notes-copy>p { color: #c9bba6; }
+.notes-copy>.project-status { color: #f3e7d3; border-top: 1px solid #4b433d; }
+dialog { border: 1px solid #4b433d; }
+dialog::backdrop { background: #f3e7d370; }
+@media(max-width:780px) {
+  .decision-panel { border-top: 1px solid #4b433d; }
+}
+.first-visit { border-top: 1px solid #4b433d; border-bottom: 1px solid #4b433d; }
+.guide-heading>p { color: #f3e7d3; }
+.guide-heading>p>span { color: #c9bba6; }
+.guide-heading>button { border-bottom: 1px solid #c9bba6; }
+.guide-steps li { color: #c9bba6; }
+.guide-steps li>span { border: 1px solid #c9bba6; }
+.guide-steps li[aria-current=step] { color: #f3e7d3; }
+.guide-steps li[aria-current=step]>span { background: #f3e7d3; border-color: #f3e7d3; color: #0b0a0e; }
+.guide-steps li.complete>span { background: #1c1a20; border-color: #c9bba6; }
+.guide-current p { color: #f3e7d3; }
+.guide-current #guide-english { color: #c9bba6; }
+.guide-current .solid small { color: #4b433d; }
+.guide-proof { color: #f3e7d3; }
+.guide-proof span:first-child { color: #ff9a5c; }
+.scene-callout { background: #0d0c0fdf; border-left: 2px solid #c9bba6; color: #c9bba6; }
+.scene-callout span { color: #c9bba6; }
+.guide-rule-preview { color: #c9bba6; }

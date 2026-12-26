@@ -8,6 +8,9 @@ const INITIAL = [
   { id: 'd', label: 'Traces of light', x: 2.8, z: .7 },
 ];
 const INK = '#343137';
+// Pages may set --scene-night: 1 on the canvas to show the room after dark.
+const DAY = { sky: '#e8e5de', floor: '#e8e2d6', wall: '#e2dbcf', line: '#bfb6a8', border: '#aaa08e', ambient: 2.25, sun: 3.2, fill: 1.1 };
+const NIGHT = { sky: '#0e0d13', floor: '#3a3746', wall: '#34313f', line: '#8fc0c6', border: '#ff9a5c', ambient: .75, sun: 2.3, fill: .9 };
 const PALETTE = ['#b0a4c9', '#c9a576', '#9daa9c', '#c29d96'];
 const clamp = (v, min, max) => Math.max(min, Math.min(max, v));
 const normalizedRegion = (a, b) => ({
@@ -164,25 +167,26 @@ export class BoundaryScene {
     r.outputColorSpace = THREE.SRGBColorSpace;
     r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = 1.18;
     r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
-    this.scene = new THREE.Scene(); this.scene.background = new THREE.Color('#e8e5de');
-    this.scene.fog = new THREE.Fog('#e8e5de', 21, 45);
+    const tone = this.tone = getComputedStyle(this.canvas).getPropertyValue('--scene-night').trim() === '1' ? NIGHT : DAY;
+    this.scene = new THREE.Scene(); this.scene.background = new THREE.Color(tone.sky);
+    this.scene.fog = new THREE.Fog(tone.sky, 21, 45);
     this.camera = new THREE.PerspectiveCamera(39, 1, .1, 70);
     this.planCamera = new THREE.OrthographicCamera(-6, 6, 4, -4, .1, 35);
     this.planCamera.position.set(0, 15, 0); this.planCamera.up.set(0, 0, -1); this.planCamera.lookAt(0, 0, 0);
-    this.scene.add(new THREE.HemisphereLight('#fffaf0', '#aeb0b1', 2.25));
-    const sun = new THREE.DirectionalLight('#fff4dc', 3.2);
+    this.scene.add(new THREE.HemisphereLight('#fffaf0', '#aeb0b1', tone.ambient));
+    const sun = new THREE.DirectionalLight('#fff4dc', tone.sun);
     sun.position.set(-4, 9, 6); sun.castShadow = true;
     sun.shadow.mapSize.set(2048, 2048); sun.shadow.camera.left = -7; sun.shadow.camera.right = 7;
     sun.shadow.camera.top = 6; sun.shadow.camera.bottom = -6;
     sun.shadow.normalBias = .025; sun.shadow.bias = -.0001;
     sun.shadow.radius = 4; this.scene.add(sun);
-    const fill = new THREE.DirectionalLight('#d8d4f0', 1.1); fill.position.set(5, 4, -3); this.scene.add(fill);
-    const floor = new THREE.MeshStandardMaterial({ color: '#e8e2d6', roughness: .97 });
-    const ground = this._mesh(new THREE.PlaneGeometry(160, 160), new THREE.MeshStandardMaterial({ color: '#e8e5de', roughness: 1 }), [0, -.145, 0]);
+    const fill = new THREE.DirectionalLight('#d8d4f0', tone.fill); fill.position.set(5, 4, -3); this.scene.add(fill);
+    const floor = new THREE.MeshStandardMaterial({ color: this.tone.floor, roughness: .97 });
+    const ground = this._mesh(new THREE.PlaneGeometry(160, 160), new THREE.MeshStandardMaterial({ color: tone.sky, roughness: 1 }), [0, -.145, 0]);
     ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true;
     const slab = this._mesh(new THREE.BoxGeometry(9.5, .14, 6.65), floor, [0, -.07, 0]); slab.receiveShadow = true;
     this._floorLines();
-    const backWall = this._mesh(new THREE.BoxGeometry(9.5, .32, .13), new THREE.MeshStandardMaterial({ color: '#e2dbcf', roughness: .92 }), [0, .16, -3.25]);
+    const backWall = this._mesh(new THREE.BoxGeometry(9.5, .32, .13), new THREE.MeshStandardMaterial({ color: this.tone.wall, roughness: .92 }), [0, .16, -3.25]);
     backWall.receiveShadow = true;
     const rail = this._mesh(new THREE.BoxGeometry(9.5, .025, .025), new THREE.MeshStandardMaterial({ color: '#c6bbaa', metalness: .2, roughness: .7 }), [0, .33, -3.16]);
     rail.castShadow = true;
@@ -198,10 +202,10 @@ export class BoundaryScene {
     const points = [];
     for (let x = -4; x <= 4; x += .5) points.push(new THREE.Vector3(x, .006, -2.6), new THREE.Vector3(x, .006, 2.6));
     for (let z = -2.5; z <= 2.5; z += .5) points.push(new THREE.Vector3(-4, .006, z), new THREE.Vector3(4, .006, z));
-    const lines = new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(points), new THREE.LineBasicMaterial({ color: '#bfb6a8', transparent: true, opacity: .21 }));
+    const lines = new THREE.LineSegments(new THREE.BufferGeometry().setFromPoints(points), new THREE.LineBasicMaterial({ color: this.tone.line, transparent: true, opacity: .21 }));
     this.scene.add(lines);
     const border = [new THREE.Vector3(-4, .009, -2.6), new THREE.Vector3(4, .009, -2.6), new THREE.Vector3(4, .009, 2.6), new THREE.Vector3(-4, .009, 2.6), new THREE.Vector3(-4, .009, -2.6)];
-    this.scene.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(border), new THREE.LineBasicMaterial({ color: '#aaa08e', transparent: true, opacity: .48 })));
+    this.scene.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(border), new THREE.LineBasicMaterial({ color: this.tone.border, transparent: true, opacity: .48 })));
   }
 
   _sculpture() {

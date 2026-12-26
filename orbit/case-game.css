@@ -1,0 +1,40 @@
+/* Night colours for the game case pages. Loaded after game-fellow.css, fellow-play/case.css; layout stays there. */
+
+/* game-fellow.css */
+:root { --paper: #0e0d10; --ink: #f3e7d3; --muted: #c9bba6; --line: #f3e7d32a; --lilac: #100f12; }
+a:focus-visible, button:focus-visible, video:focus-visible { outline: 2px solid #c9bba6; }
+.skip { background: #0d0c0f; }
+.case-nav { background: #0e0d10ed; }
+h1>span { color: #c9bba6; }
+figcaption a { border-bottom: 1px solid #f3e7d345; }
+.story-copy .lead, .paper-copy .lead { color: #f3e7d3; }
+.text-link { border-bottom: 1px solid #f3e7d365; }
+.project-facts dd { color: #c9bba6; }
+.chapter-body .chapter-lead { color: #f3e7d3; }
+.film-tabs button { background: none; color: #c9bba6; }
+.implementation { background: #121115; }
+.implementation-intro { color: #c9bba6; }
+.behaviour-list li { border-top: 1px solid #f3e7d330; }
+.behaviour-list p { color: #c9bba6; }
+.implementation-note { border-top: 1px solid #f3e7d330; }
+.implementation-note p { color: #c9bba6; }
+.paper-status { border: 1px solid #c9bba650; color: #c9bba6; }
+.research-split span { color: #c9bba6; }
+.implementation-note a { border-bottom: 1px solid #c9bba665; }
+
+/* fellow-play/case.css */
+.gf-overview>p { color: #c9bba6; }
+.gf-arcade { background: #100f12; }
+.gf-arcade .arcade-head button, .gf-arcade .touch-controls button { background: transparent; }
+.gf-arcade button[aria-pressed=true], .gf-arcade button[data-held=true] { background: #16151a; border-color: #c9bba6; color: #f3e7d3; }
+.gf-arcade .arcade-head button:not(:disabled):hover, .gf-arcade .touch-controls button:hover { background: #0d0c0f; }
+.gf-arcade .fellow-icon { color: #c9bba6; }
+.gf-arcade .label { color: #c9bba6; }
+.gf-arcade .primary { border: 1px solid #4b433d; background: #100f13; color: #f3e7d3; }
+.gf-arcade .primary:hover { background: #0d0c0f; }
+.gf-arcade .keyboard-hint { color: #c9bba6; }
+.gf-arcade .live { color: #f3e7d3; }
+.gf-arcade .metrics dt { color: #c9bba6; }
+.gf-arcade .signal { background: #d97a45; }
+.gf-arcade .behavior-name { color: #f3e7d3; }
+.gf-arcade .behavior-copy, .gf-arcade .callout { color: #c9bba6; }

@@ -1,0 +1,17 @@
+/* Shared by the ten case pages: type, night sky and one quiet arc of the ring. */
+@font-face{font-family:Archivo;src:url(../assets/fonts/archivo-latin.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:dark;--font:Archivo,'Helvetica Neue',Arial,sans-serif;--sans:var(--font);--display:var(--font)}
+html{background:#0b0a0e}
+body{background:url(../assets/orbit/ring.webp) 100% 0/min(100%,1900px) auto no-repeat #0b0a0e;color:#f3e7d3;font-family:var(--font)}
+h1,h2,h3{font-stretch:115%;font-weight:550}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline-color:#ff9a5c}
+.case-nav{background:linear-gradient(#0b0a0ef2 55%,#0b0a0e00);backdrop-filter:none}
+.header{background:none}
+.skip{background:#f3e7d3;color:#0b0a0e}
+
+/* Survey boards were multiplied into white paper; diagrams and plots were drawn on it. */
+figure img{mix-blend-mode:normal!important}
+button.text-link{background:none;border:0;border-bottom:1px solid #c9bba6}
+.coursework-cover img[src$=".svg"],.coursework-plot img{filter:invert(.93) hue-rotate(180deg);border-color:#f3e7d3}
+.coursework-metrics div{border-top:1px solid #ff9a5c}
+#boundary-canvas{--scene-night:1}

@@ -1,5 +1,5 @@
 import { createState, dispatch, suggestionCatalogue, boundaryReason } from './boundary-model.mjs';
-import { BoundaryScene } from './boundary-scene.js?v=20261028-guide';
+import { BoundaryScene } from './boundary-scene.js?v=20261226-night';
 
 const $ = selector => document.querySelector(selector);
 const stageNames = {arrange:'Arranging', review:'Reviewing'};
